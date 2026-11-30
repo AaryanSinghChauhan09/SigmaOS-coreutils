@@ -1,0 +1,22 @@
+[package]
+name = "sigmaos_coreutils"
+version = "0.1.0"
+edition = "2021"
+authors = ["SigmaOS Team"]
+description = "Core userland utility library for SigmaOS: file, text, and path helpers"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils"
+readme = "README.md"
+keywords = ["coreutils", "userland", "os"]
+categories = ["os", "command-line-utilities"]
+
+[dependencies]
+thiserror = "1.0"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev]
+opt-level = 0
+debug = false
+incremental = false

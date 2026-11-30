@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-coreutils"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "Core userland utility library: path, text, and file helpers for sigmaos-* commands"
+upstream = []
+
+[contract]
+provides = ["coreutils-lib", "path-helpers", "text-helpers"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "CLI binaries for ls/cat/wc/cp/mv and GNU-compatible flags"
