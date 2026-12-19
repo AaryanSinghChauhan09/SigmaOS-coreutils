@@ -1,6 +1,6 @@
 ---
 name: sigmaos-coreutils-maintenance
-description: Maintain SigmaOS-coreutils (system): Maintain SigmaOS-coreutils implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-coreutils (system): Maintain SigmaOS-coreutils implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-coreutils Maintenance & Parity Skill
