@@ -1,6 +1,6 @@
 # SigmaOS-coreutils Component Wiki
 
-SigmaOS SigmaOS-coreutils component
+Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Overview
 
