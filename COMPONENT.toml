@@ -4,6 +4,10 @@ description = "Core utilities component for SigmaOS — currently a minimal scaf
 tier=1
 language="rust"
 
+[contract]
+provides = ["sigmaos-coreutils"]
+depends_on = []
+
 [maturity]
 status = "Scaffold"
 test_evidence = "cargo test"

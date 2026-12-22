@@ -6,7 +6,7 @@ Core utilities component for SigmaOS — currently a minimal scaffold; see STATU
 
 SigmaOS-coreutils is a SigmaOS component. **Language:** rust · **Tier:** 1
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-coreutils`
 
 **Depends on:** (none)
 
