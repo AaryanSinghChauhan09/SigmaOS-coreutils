@@ -3,6 +3,7 @@ name="sigmaos-coreutils"
 version="0.2.0"
 edition="2021"
 license="GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils"
 description="Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH"
 [[bin]]
 name="sigmaos-coreutils"
