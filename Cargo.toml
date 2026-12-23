@@ -1,11 +1,10 @@
 [package]
 name="sigmaos-coreutils"
-version="0.1.0"
+version="0.2.0"
 edition="2021"
 license="GPL-3.0-or-later"
-description="Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description="Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH"
 [[bin]]
 name="sigmaos-coreutils"
 path="src/main.rs"
 [dependencies]
-serde={version="1.0",features=["derive"]}

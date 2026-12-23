@@ -40,9 +40,11 @@ Core utilities are the foundation of any Debian-track installed system:
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Test evidence:** cargo test
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Applet registry table with --help passthrough, shell-completion generation, ISO bundling of the sigmaos-* applet set
+- **Test evidence:** 4 AAA unit tests (exec-bit detection, applet resolution, PATH scanning/dedup, usage); clippy/fmt clean; dispatch smoke-tested
+- Declared next milestone: Applet registry table with --help passthrough, shell-completion generation, ISO bundling of the sigmaos-* applet set
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 <!-- sigmaos-whats-next:end -->

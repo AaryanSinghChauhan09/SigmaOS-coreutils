@@ -1,26 +1,46 @@
 # SigmaOS-coreutils
 
-- **Description:** Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Language:** rust · **Maturity:** Scaffold
-- **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
+- **Description:** Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH
+- **Language:** rust · **Maturity:** Implemented
+- **Implementation:** Rust crate — 1 source file(s), ~195 non-empty LOC
 - **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-coreutils`
 
+## CLI
+
+```
+sigmaos-coreutils — SigmaOS core utilities suite (multicall dispatcher)
+
+USAGE:
+    sigmaos-coreutils <applet> [args...]   Run the sigmaos-<applet> tool
+    sigmaos-coreutils --list               List applets available on PATH
+    sigmaos-coreutils --help | --version
+
+Applets are the individual SigmaOS-* coreutils components
+(sigmaos-echo, sigmaos-cat, sigmaos-seq, sigmaos-printf, ...),
+resolved as `sigmaos-<applet>` executables on PATH.
+```
+
+## Next milestone
+
+Applet registry table with --help passthrough, shell-completion generation, ISO bundling of the sigmaos-* applet set
+
 ## Test evidence
 
-cargo test
+4 AAA unit tests (exec-bit detection, applet resolution, PATH scanning/dedup, usage); clippy/fmt clean; dispatch smoke-tested
 
 ## Quick start
 
 ```sh
 cargo build --release
-cargo run --release --
+cargo run --release -- --help
 # or install: cargo install --path .
 ```
 
 ## What's next
 
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: Applet registry table with --help passthrough, shell-completion generation, ISO bundling of the sigmaos-* applet set
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test

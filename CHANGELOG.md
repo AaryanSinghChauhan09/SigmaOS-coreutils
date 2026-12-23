@@ -4,6 +4,8 @@
 
 ### Added
 
+- real multicall dispatcher: resolves sigmaos-<applet> on PATH, --list/--help/--version, exec-bit checks (2026-12-24)
+
 - initial SigmaOS-coreutils (2026-12-11, `e7692e5`)
 
 ### Fixed

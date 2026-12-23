@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-coreutils
-- **Description:** Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Implementation:** Rust — 1 source file(s), ~56 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Description:** Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH
+- **Implementation:** Rust — 1 source file(s), ~195 LOC + 1 shell script(s), ~78 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add Debian-track readiness and maintenance notes to wiki (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** docs(readme): regenerate README — accurate test detection, manifest sync (2026-12-23)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
@@ -25,9 +25,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Test evidence:** cargo test
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Applet registry table with --help passthrough, shell-completion generation, ISO bundling of the sigmaos-* applet set
+- **Test evidence:** 4 AAA unit tests (exec-bit detection, applet resolution, PATH scanning/dedup, usage); clippy/fmt clean; dispatch smoke-tested
+- Declared next milestone: Applet registry table with --help passthrough, shell-completion generation, ISO bundling of the sigmaos-* applet set
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
