@@ -3,7 +3,7 @@
 - **Description:** Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 - **Language:** rust · **Maturity:** Scaffold
 - **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-coreutils`
 
 ## Test evidence
