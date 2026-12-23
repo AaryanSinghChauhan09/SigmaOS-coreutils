@@ -1,6 +1,7 @@
 [component]
 name="SigmaOS-coreutils"
 description = "Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH"
+license = "GPL-3.0-or-later"
 tier=1
 language="rust"
 
