@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+- **Description:** Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH
 - **Category / Domain:** `system` (CLI Utilities, Coreutils, Developer Tools & Libraries)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes

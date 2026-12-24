@@ -1,6 +1,6 @@
 # SigmaOS-coreutils Component Wiki
 
-Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH
 
 ## Overview
 
