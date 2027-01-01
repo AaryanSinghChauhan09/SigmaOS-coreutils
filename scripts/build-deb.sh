@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-applet binaries on PAT
- Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-applet binaries on PAT
+ SigmaOS component: Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-applet binaries on PAT
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
