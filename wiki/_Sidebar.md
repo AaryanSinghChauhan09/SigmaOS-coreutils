@@ -2,6 +2,7 @@
 
 - [Home](Home.md) — SigmaOS-coreutils Wiki
 - [coreutils_Wiki](coreutils_Wiki.md) — SigmaOS-coreutils Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-coreutils — Development Plan
 
 ## Fleet
 
